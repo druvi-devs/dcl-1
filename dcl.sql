@@ -1,0 +1,15 @@
+select * from dql;
+update dql set address = 'bng' where rollno = 'abc125';
+update dql set address = 'del' where rollno = 'abc124';
+update dql set address = 'guj' where rollno = 'abc123';
+update dql set college = 'mrd' where name = 'gaanvi';
+update dql set college = 'cbit' where name = 'Nishvi';
+update dql set dept = 'ece' where name = 'lily';
+update dql set dept = 'eee' where name = 'mimi';
+update dql set dept = 'ds' where name = 'sanvi';
+update dql set address = 'hyd' where name = 'haanvi';
+update dql set email = 'saanvi1@gmail.com' where name ='sanvi';
+select * from dql;
+select count(*) from dql;
+delete from dql order by cgp limit 4;
+select * from dql;
